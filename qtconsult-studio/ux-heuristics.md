@@ -1,5 +1,7 @@
 # QtConsult Studio · 可用性判据（UX / heuristics）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/studio`（Flutter 看板）；取证日期 2026-12-11（实读仓内 `src/studio/lib` 与 AGENTS 的 OODA 约定）。
+
 ## 十条判据
 
 1. **系统状态可见**——每张卡有明确状态，看板顶部显示「几件在等我、几件在等别人」；

@@ -1,5 +1,7 @@
 # QtConsult Site · 可用性判据（UX / heuristics）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/site`（MyST 文档站，部署 `docs.consult.quanttide.com`，`docs/*` tag 触发）；取证日期 2026-12-11（实读 `docs/` 目录与 `myst.yml`）。
+
 ## 十条判据
 
 1. **系统状态可见**——文档站不对话，用位置感代替状态：当前组、当前页、上一级一屏内可辨；

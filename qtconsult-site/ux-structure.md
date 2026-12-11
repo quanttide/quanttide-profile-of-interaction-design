@@ -1,5 +1,7 @@
 # QtConsult Site · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/site`（MyST 文档站，部署 `docs.consult.quanttide.com`，`docs/*` tag 触发）；取证日期 2026-12-11（实读 `docs/` 目录与 `myst.yml`）。
+
 ## 一、读者的决定序列
 
 进站 → 认出「我是哪类读者」→ 进对应组 → 找到「我要做的那一件事」的页面 → 照做。

@@ -1,5 +1,7 @@
 # QtConsult Studio · 表面层（UI / surface）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/studio`（Flutter 看板）；取证日期 2026-12-11（实读仓内 `src/studio/lib` 与 AGENTS 的 OODA 约定）。
+
 ## 一、对比
 
 - 状态色阶固定一套（等进行中／等别人／完成），不逐看板换色；

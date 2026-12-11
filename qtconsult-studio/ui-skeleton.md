@@ -1,5 +1,7 @@
 # QtConsult Studio · 骨架层（UI / skeleton）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/studio`（Flutter 看板）；取证日期 2026-12-11（实读仓内 `src/studio/lib` 与 AGENTS 的 OODA 约定）。
+
 ## 组件处置
 
 现有：`login_screen`、`claims_screen`，看板复用 `quanttide_project` 的 BoardCard／BoardList／Board。

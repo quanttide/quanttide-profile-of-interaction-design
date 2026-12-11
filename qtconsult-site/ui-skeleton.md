@@ -1,5 +1,7 @@
 # QtConsult Site · 骨架层（UI / skeleton）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/site`（MyST 文档站，部署 `docs.consult.quanttide.com`，`docs/*` tag 触发）；取证日期 2026-12-11（实读 `docs/` 目录与 `myst.yml`）。
+
 ## 组件处置
 
 | 区块 | 现状 | 处置 |

@@ -1,5 +1,7 @@
 # QtConsult Studio · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/studio`（Flutter 看板）；取证日期 2026-12-11（实读仓内 `src/studio/lib` 与 AGENTS 的 OODA 约定）。
+
 ## 一、使用者的决定序列（OODA）
 
 登入 → 观察（看板上有哪些卡、各自什么状态）→ 判断（哪些该我动、哪些在等别人）→ 决定（先动哪一张）→ 行动（改状态、补信息、交付）。

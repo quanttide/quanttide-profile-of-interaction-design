@@ -1,18 +1,21 @@
-# QtConsult Lite · 理想体验
+# QtConsult Lite · 理想体验（方案文档站）
+
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/lite`，部署 `lite.consult.quanttide.com`（OSS 桶 `qtconsult-lite`，`lite/*` tag 触发）；取证日期 2026-12-11（实读 `src/lite/README.md` 与 `src/` 结构）。与老仓 `qtcloud-consult` 的 lite（`lite.consult.cloud.quanttide.com`）不是同一端。
 
 ## 一句话
 
-按方向找到方案，看三步就知道这事能不能在自己公司照着做，想深究就点进事实源。
+翻目录找到自己方向的方案，点开一页读完，验收标准列成清单可以当场对。
 
 ## 定位
 
-餐厅。对外取货面：在研发中的咨询方案按方向、方案、步骤三层上架，读者是来挑方案的人，不是来读方法论的。
+餐厅。只读的方案文档站：首页是方案目录，方案走 `/solutions/<name>`，一页读完一篇文档。
 
 ## 取舍
 
-- **三层结构与咨询档案同构**：方向 → 方案 → 步骤，档案怎么分这边就怎么分，不另造一套分类；
-- **状态必须显式**：方案带 `wip`（步骤已分解）与 `draft`（方案已形成、步骤随实施补充）两态，读者要一眼看出能不能照做；
-- **方法本体不在这里**：只存定位、步骤与事实源入口（`source`），方法在域 handbook 与咨询档案。
+- **只读、无表单、无登录**：认领、本企业接入填报、验收判定都在 Studio 做，这里一概不做；
+- **正文四段渲染**：需求、意图、方案、验收；验收标准列成清单，不用勾选框——方框只表示「一条可核对的条目」；
+- **正本在 provider 桶**：`<prefix>/solution/<name>.json`，形状是 `quanttide-tech-toolkit` 的 `ConsultSolution`；前端不存方案数据。
+
 
 ## 这个应用的四层
 
@@ -20,11 +23,11 @@
 
 | 文件 | 层 | 管什么 |
 |---|---|---|
-| [ux-structure.md](ux-structure.md) | 结构层 | 决定序列、信息归属、三层披露、清单先行 |
+| [ux-structure.md](ux-structure.md) | 结构层 | 决定序列、信息归属、三层披露、内容清单 |
 | [ux-heuristics.md](ux-heuristics.md) | 可用性判据 | Nielsen 十条落到本应用 + 已知走样 |
 | [ui-skeleton.md](ui-skeleton.md) | 骨架层 | 组件处置、主行动位置 |
 | [ui-surface.md](ui-surface.md) | 表面层 | 对比、邻近、对齐、重复 |
 
-## 当前形态
+## 当前形态（实读）
 
-Vite + React。方案数据在 `src/solutions.ts`：五个方向（devops-engineering、business-development、human-resources、product-development、vibe-working），每个方案带 `status`、`summary`、`steps`、`source`、`sourceLabel`。
+`src/` 结构：`App.tsx` + `routes.ts`，`components/SolutionsProvider.tsx` 与 `solutionsContext.ts` 负责取数分发，`pages/Home.tsx`（目录）与 `pages/SolutionDetail.tsx`（正文），`services/api.ts` 与 `services/solutions.ts` 走接口。正式构建必须给 `QTCONSULT_API_BASE_URL`。

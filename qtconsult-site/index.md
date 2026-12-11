@@ -1,5 +1,7 @@
 # QtConsult Site · 理想体验
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/site`（MyST 文档站，部署 `docs.consult.quanttide.com`，`docs/*` tag 触发）；取证日期 2026-12-11（实读 `docs/` 目录与 `myst.yml`）。
+
 ## 一句话
 
 进来先认出自己是哪一种读者，一路点到能照做的那一页，不用在半路判断「这页是给谁写的」。

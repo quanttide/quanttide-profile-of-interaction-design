@@ -1,5 +1,7 @@
 # QtConsult Studio · 理想体验
 
+> **归属**：仓 `quanttide/qtconsult`，端位 `src/studio`（Flutter 看板）；取证日期 2026-12-11（实读仓内 `src/studio/lib` 与 AGENTS 的 OODA 约定）。
+
 ## 一句话
 
 打开看板就知道手上哪几张卡要动，判断、决定、行动都在这块板上完成，不用切去别处。
