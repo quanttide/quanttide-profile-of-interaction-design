@@ -1,5 +1,7 @@
 # QtGame Tycoon 理想的交互设计体验
 
+> **归属**：仓 `quanttide/qtgame-tycoon`，实现 `src/game.js` + `src/index.html` + `src/style.css`（Web 游戏，发行包 dist／dist-taptap／dist-xhs）；取证日期 2026-12-11（试玩反馈见 `quanttide-journal-of-game-development` 同名主题页）。
+
 ## 一句话
 
 打开就出摊：眼前的锅气和客人就是账，军师在旁报数，猜的和测的一眼可辨。

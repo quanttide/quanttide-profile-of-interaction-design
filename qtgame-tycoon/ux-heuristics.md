@@ -1,5 +1,7 @@
 # QtGame Tycoon · 可用性判据（UX / heuristics）
 
+> **归属**：仓 `quanttide/qtgame-tycoon`，实现 `src/game.js` + `src/index.html` + `src/style.css`（Web 游戏，发行包 dist／dist-taptap／dist-xhs）；取证日期 2026-12-11（试玩反馈见 `quanttide-journal-of-game-development` 同名主题页）。
+
 按 Nielsen 十条可用性启发式逐条落到这个游戏的具体做法，每条给能当场核的判据。末尾收六条 AI 写界面时实际长出来的走样，作为反面实例。
 
 ## 十条判据

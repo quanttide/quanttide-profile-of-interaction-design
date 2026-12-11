@@ -1,5 +1,7 @@
 # QtGame Tycoon · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtgame-tycoon`，实现 `src/game.js` + `src/index.html` + `src/style.css`（Web 游戏，发行包 dist／dist-taptap／dist-xhs）；取证日期 2026-12-11（试玩反馈见 `quanttide-journal-of-game-development` 同名主题页）。
+
 结构层回答三件事：玩家每天要做的决定怎么串成流程、每一屏归哪些信息、一条信息在第几层露出来。对应 Garrett 五层里的 structure，理想体验本身见 [index.md](index.md)。
 
 ## 一、每天的决定序列

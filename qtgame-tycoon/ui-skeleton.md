@@ -1,5 +1,7 @@
 # QtGame Tycoon · 骨架层（UI / skeleton）
 
+> **归属**：仓 `quanttide/qtgame-tycoon`，实现 `src/game.js` + `src/index.html` + `src/style.css`（Web 游戏，发行包 dist／dist-taptap／dist-xhs）；取证日期 2026-12-11（试玩反馈见 `quanttide-journal-of-game-development` 同名主题页）。
+
 骨架层只管一件事：这屏上摆什么、留几个、主行动在哪。对应 Garrett 五层的 skeleton，信息该不该出现由 [ux-structure.md](ux-structure.md) 定，视觉权重见 [ui-surface.md](ui-surface.md)。
 
 ## 为什么减

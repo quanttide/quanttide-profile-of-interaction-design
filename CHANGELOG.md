@@ -1,7 +1,7 @@
 # CHANGELOG
 
 ## [Unreleased]
-- 归属错误全部纠正：`qtdata-site`／`qtdata-lite`／`qtdata-studio` 三组按 `quanttide/qtdata` 真身重建（site 是量潮数据展示站，部署 data.quanttide.com；lite 只留壳、内容由 provider `GET /content` 下发；studio 是观测面，Web 走 studio.data.quanttide.com）；`qtconsult-lite` 按 `quanttide/qtconsult/src/lite` 真身重写（原依据误用老仓 qtcloud-consult）；九个应用目录统一加「归属」行（仓＋端位＋部署域＋取证日期）
+- 归属错误全部纠正：`qtdata-site`／`qtdata-lite`／`qtdata-studio` 三组按 `quanttide/qtdata` 真身重建（site 是量潮数据展示站，部署 data.quanttide.com；lite 只留壳、内容由 provider `GET /content` 下发；studio 是观测面，Web 走 studio.data.quanttide.com）；`qtconsult-lite` 按 `quanttide/qtconsult/src/lite` 真身重写（原依据误用老仓 qtcloud-consult）；十个应用目录统一加「归属」行（含 qtgame-tycoon）（仓＋端位＋部署域＋取证日期）
 - `AGENTS.md` 建设规范补三条：归属先行（不从应用名推断仓）、当前形态必须带证据（取不到证写「未取证」）、一个应用一个验收单元（不批量套模板）
 - 纠正归属错误：原 `qtdata-site`／`qtdata-lite`／`qtdata-studio` 三组的实测依据取自 `quanttide/qtcloud-data`（量潮数据云门户），与 `quanttide/qtdata`（量潮数据展示站）不是同一产品，改名 `qtcloud-data-{site,lite,studio}`，并各篇首加「归属」行（仓 + 端位 + 取证日期）；`qtdata-*` 三篇待按 `quanttide/qtdata` 取证后重建
 - 新增六个应用档案，均按 Garrett 五层四篇（`ux-structure`／`ux-heuristics`／`ui-skeleton`／`ui-surface`）加 `index.md`：

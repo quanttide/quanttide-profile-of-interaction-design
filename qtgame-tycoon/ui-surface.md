@@ -1,5 +1,7 @@
 # QtGame Tycoon · 表面层（UI / surface）
 
+> **归属**：仓 `quanttide/qtgame-tycoon`，实现 `src/game.js` + `src/index.html` + `src/style.css`（Web 游戏，发行包 dist／dist-taptap／dist-xhs）；取证日期 2026-12-11（试玩反馈见 `quanttide-journal-of-game-development` 同名主题页）。
+
 表面层管视觉权重：什么该最先被看到、什么该退到背景。对应 Garrett 五层的 surface，用通行的四项视觉原则（对比、邻近、对齐、重复）来判，不自造词。
 
 ## 一、对比决定第一眼
