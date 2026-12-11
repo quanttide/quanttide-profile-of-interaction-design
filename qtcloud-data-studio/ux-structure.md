@@ -1,5 +1,7 @@
 # QtData Studio · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/studio`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的工作台（Flutter + go_router，七条平级路由）。
+
 ## 一、使用者的决定序列
 
 打开 → 看今天手上有什么（进行中的需求与作业）→ 挑一件做 → 做到卡点（缺数据、要传输、待确认）→ 处理卡点 → 交付（蓝图、合同）。

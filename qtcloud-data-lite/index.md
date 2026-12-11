@@ -1,4 +1,6 @@
-# QtData Lite · 理想体验
+# QtCloud Data Lite · 理想体验（量潮数据云消费面）
+
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/lite`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的轻量消费面（`/` 清单、`/shelf` 上架、`/recipes/:slug` 详情）。
 
 ## 一句话
 

@@ -1,4 +1,6 @@
-# QtData Studio · 理想体验
+# QtCloud Data Studio · 理想体验（量潮数据云工作台）
+
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/studio`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的工作台（Flutter + go_router，七条平级路由）。
 
 ## 一句话
 

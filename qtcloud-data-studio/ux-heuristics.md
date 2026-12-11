@@ -1,5 +1,7 @@
 # QtData Studio · 可用性判据（UX / heuristics）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/studio`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的工作台（Flutter + go_router，七条平级路由）。
+
 ## 十条判据
 
 1. **系统状态可见**——首页常显「几件在进行、几件等我、几件卡住」；长任务有进度不是转圈；

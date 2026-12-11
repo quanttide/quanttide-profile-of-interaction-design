@@ -1,5 +1,7 @@
 # QtData Lite · 表面层（UI / surface）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/lite`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的轻量消费面（`/` 清单、`/shelf` 上架、`/recipes/:slug` 详情）。
+
 ## 一、对比
 
 - 列表项标题重于说明文字，两级足够，不出现第三种字号；

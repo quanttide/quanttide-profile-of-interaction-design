@@ -1,5 +1,7 @@
 # QtData Studio · 表面层（UI / surface）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/studio`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的工作台（Flutter + go_router，七条平级路由）。
+
 ## 一、对比
 
 - 状态用色阶区分（进行中／等待／失败），不靠图标猜；

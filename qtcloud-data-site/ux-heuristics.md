@@ -1,5 +1,7 @@
 # QtData Site · 可用性判据（UX / heuristics）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云门户（部署在 data.cloud.quanttide.com）。
+
 ## 十条判据
 
 1. **系统状态可见**——站点不对话，用「此处有几个去处、各自是什么」代替状态；

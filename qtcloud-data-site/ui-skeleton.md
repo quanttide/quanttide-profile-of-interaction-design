@@ -1,5 +1,7 @@
 # QtData Site · 骨架层（UI / skeleton）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云门户（部署在 data.cloud.quanttide.com）。
+
 ## 组件处置
 
 当前 `App.tsx` 的结构只有两段：`section.hero`（`h1` 量潮数据云）与 `section.clouds`（`h2` 产品）。

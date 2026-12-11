@@ -1,4 +1,6 @@
-# QtData Site · 理想体验
+# QtCloud Data Site · 理想体验（量潮数据云门户）
+
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云门户（部署在 data.cloud.quanttide.com）。
 
 ## 一句话
 

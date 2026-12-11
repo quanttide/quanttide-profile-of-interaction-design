@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## [Unreleased]
+- 纠正归属错误：原 `qtdata-site`／`qtdata-lite`／`qtdata-studio` 三组的实测依据取自 `quanttide/qtcloud-data`（量潮数据云门户），与 `quanttide/qtdata`（量潮数据展示站）不是同一产品，改名 `qtcloud-data-{site,lite,studio}`，并各篇首加「归属」行（仓 + 端位 + 取证日期）；`qtdata-*` 三篇待按 `quanttide/qtdata` 取证后重建
 - 新增六个应用档案，均按 Garrett 五层四篇（`ux-structure`／`ux-heuristics`／`ui-skeleton`／`ui-surface`）加 `index.md`：
   - `qtdata-site`——店招，单页 React 19，一屏三问（卖什么／给谁／下一步去哪）
   - `qtdata-lite`——餐厅，`/` 清单、`/shelf` 上架、`/recipes/:slug` 详情，页签即路由且 ≤ 4

@@ -1,5 +1,7 @@
 # QtData Site · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云门户（部署在 data.cloud.quanttide.com）。
+
 ## 一、读者的决定序列
 
 进页 → 判断「这里有没有我要的东西」→ 判断「我这种角色用得着吗」→ 点一个去处。

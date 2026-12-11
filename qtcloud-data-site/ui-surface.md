@@ -1,5 +1,7 @@
 # QtData Site · 表面层（UI / surface）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/site`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云门户（部署在 data.cloud.quanttide.com）。
+
 ## 一、对比
 
 - 主张一句大字，其余说明退一档；不允许两个同级大字抢焦点；

@@ -1,5 +1,7 @@
 # QtData Lite · 结构层（UX / structure）
 
+> **归属**：仓 `quanttide/qtcloud-data`，端位 `src/lite`；取证日期 2026-12-11（改版提交 `9aa5fd2`，发版 `site/v0.1.1`）。这是量潮数据云的轻量消费面（`/` 清单、`/shelf` 上架、`/recipes/:slug` 详情）。
+
 ## 一、读者的决定序列
 
 进页 → 扫清单判断「有没有我能用的」→ 点开一份看「能不能直接照着做」→ 取走（或转去问人）。
