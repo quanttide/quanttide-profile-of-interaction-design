@@ -1,6 +1,14 @@
 # CHANGELOG
 
 ## [Unreleased]
+- 新增六个应用档案，均按 Garrett 五层四篇（`ux-structure`／`ux-heuristics`／`ui-skeleton`／`ui-surface`）加 `index.md`：
+  - `qtdata-site`——店招，单页 React 19，一屏三问（卖什么／给谁／下一步去哪）
+  - `qtdata-lite`——餐厅，`/` 清单、`/shelf` 上架、`/recipes/:slug` 详情，页签即路由且 ≤ 4
+  - `qtdata-studio`——厨房，Flutter go_router 七条平级路由，导航照流水排不照对象排
+  - `qtconsult-site`——店招加说明书，MyST 四组（intro／user-guide／dev-guide／api-references）按读者分岔
+  - `qtconsult-lite`——餐厅，方向→方案→步骤三层，`wip`/`draft` 状态须色加字双表达
+  - `qtconsult-studio`——厨房，OODA 看板，卡片四组字段，深链 `/:wid/:pid`
+  已知走样据实记录：`qtdata-studio` 文档写 `lib/screens/tabs/` 而实际目录为平铺、`qtconsult-lite` 方案数据曾硬编码在 `solutions.ts`、`qtconsult-studio` 状态只存在 Cubit 与接口里
 - `qtgame-tycoon/` 按 Garrett 五层重切，一篇管一层：`ux-structure.md`（structure：决定序列、三层披露、信息量三层归属、字段清单先于排版、ISO 9241-11 三度量验收）、`ux-heuristics.md`（Nielsen 十条落到本游戏 + 六种 AI 走样作反面实例 + 怎么防）、`ui-skeleton.md`（skeleton：组件 14→5 处置、主行动位置）、`ui-surface.md`（surface：对比/邻近/对齐/重复、大字与灰字）；原 `ui.md`、`ux.md` 拆入四篇后删除，`index.md` 补四层导航
 - 外部试玩的六条交互问题并入既有三篇（不单独成篇）：`index.md` 结算时补「可核算优先于好看」、体验原则补三条（每样东西都要参与此刻的决定、给入口就要给结果、花钱要肉疼）；`ui.md` 三层账后补「字段清单先于排版」与手算验收；`ux.md` 偏差由四条扩为六条（新增「同名不同义」「把设计说明当玩家文案」），怎么防补两条
 
