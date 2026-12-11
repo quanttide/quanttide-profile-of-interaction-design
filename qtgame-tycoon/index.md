@@ -4,6 +4,17 @@
 
 打开就出摊：眼前的锅气和客人就是账，军师在旁报数，猜的和测的一眼可辨。
 
+## 这个应用的四层
+
+按 Garrett 五层切开，一篇管一层，查判据只去一处：
+
+| 文件 | 层 | 管什么 |
+|---|---|---|
+| [ux-structure.md](ux-structure.md) | 结构层 | 决定序列、每屏信息归属、三层披露、字段清单 |
+| [ux-heuristics.md](ux-heuristics.md) | 可用性判据 | Nielsen 十条落到本游戏 + 六种 AI 走样 |
+| [ui-skeleton.md](ui-skeleton.md) | 骨架层 | 组件 14→5 的处置、主行动位置 |
+| [ui-surface.md](ui-surface.md) | 表面层 | 对比、邻近、对齐、重复；大字与灰字 |
+
 ## 理想的体验
 
 ### 打开时：摊子已经在等你

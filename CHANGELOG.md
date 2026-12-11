@@ -1,6 +1,7 @@
 # CHANGELOG
 
 ## [Unreleased]
+- `qtgame-tycoon/` 按 Garrett 五层重切，一篇管一层：`ux-structure.md`（structure：决定序列、三层披露、信息量三层归属、字段清单先于排版、ISO 9241-11 三度量验收）、`ux-heuristics.md`（Nielsen 十条落到本游戏 + 六种 AI 走样作反面实例 + 怎么防）、`ui-skeleton.md`（skeleton：组件 14→5 处置、主行动位置）、`ui-surface.md`（surface：对比/邻近/对齐/重复、大字与灰字）；原 `ui.md`、`ux.md` 拆入四篇后删除，`index.md` 补四层导航
 - 外部试玩的六条交互问题并入既有三篇（不单独成篇）：`index.md` 结算时补「可核算优先于好看」、体验原则补三条（每样东西都要参与此刻的决定、给入口就要给结果、花钱要肉疼）；`ui.md` 三层账后补「字段清单先于排版」与手算验收；`ux.md` 偏差由四条扩为六条（新增「同名不同义」「把设计说明当玩家文案」），怎么防补两条
 
 - 新增应用档案 `qtgame-tycoon/`：模拟经营游戏理想的交互体验（场景即数字、猜测可辨、结论大字、每页一个主动作、竖屏优先）
