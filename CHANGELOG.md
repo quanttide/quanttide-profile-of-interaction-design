@@ -1,6 +1,8 @@
 # CHANGELOG
 
 ## [Unreleased]
+- 写作规范三件套：`README.md` 增「目标读者」节（写给下次接手的设计师或 AI）；新增 `CONTRIBUTING.md` 五条写作注意（先定读者、正面事实、禁令句/绝对词自查、量按一屏、交稿通读）；`AGENTS.md` 增「写作规范索引」与交稿提醒，「记现实」条改为证据分两处、index 只写设计描述
+- `qtdata-site/index.md` 按新写作规范重写：UX 四条 + UI 五条，删验收清单与细部枚举，改正面陈述
 - `qtdata-site/index.md` 重写为纯交互设计描述：UX（决定序列、披露三层、内容清单、主行动唯一、三度量验收）与 UI（骨架、首屏、区块顺序、层级/邻近/对齐/重复、窄屏验收）两大板块，删去全部代码细节
 - `qtdata-site/index.md` 理想状态（一句话／定位／取舍）移至意图仓 `qtdata-site/index.md`，本仓只留现实状态（当前形态）＋四层导航；理想与现实分仓存放
 - 归属错误全部纠正：`qtdata-site`／`qtdata-lite`／`qtdata-studio` 三组按 `quanttide/qtdata` 真身重建（site 是量潮数据展示站，部署 data.quanttide.com；lite 只留壳、内容由 provider `GET /content` 下发；studio 是观测面，Web 走 studio.data.quanttide.com）；`qtconsult-lite` 按 `quanttide/qtconsult/src/lite` 真身重写（原依据误用老仓 qtcloud-consult）；十个应用目录统一加「归属」行（含 qtgame-tycoon）（仓＋端位＋部署域＋取证日期）
